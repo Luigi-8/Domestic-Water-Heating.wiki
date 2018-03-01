@@ -24,4 +24,8 @@ The model outputs 11 graphs with each run:
 * Payback and IRR
 * NPV
 
+The variability of the model is studied for a identical case which is run 500 times and presents the standard deviation of each alternative as a percentage of the average
 
+The variation of energy consumption per alternative is also studied when the consumption pattern and the amount of people per house changes.
+
+The modules are separated for easier understanding and the ipython notebook includes a step by step explanation in Spanish.
